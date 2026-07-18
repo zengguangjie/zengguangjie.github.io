@@ -7,9 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a lecturer in the Department of Computer Engineering, [School of Computer and Communication Engineering](https://jsjytx.neuq.edu.cn/info/1041/8840.htm) (计算机与通信工程学院), at **Northeastern University at Qinhuangdao** (东北大学秦皇岛分校). I received my Ph.D. from Beihang University (北京航空航天大学) in January 2026, and my B.Eng. in Computer Science and Technology from Northeastern University.
-
-**Supervisors:** [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授) and [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授), Beihang University (北京航空航天大学).
+I am a lecturer in the Department of Computer Engineering, [School of Computer and Communication Engineering](https://jsjytx.neuq.edu.cn/info/1041/8840.htm) (计算机与通信工程学院), at **Northeastern University at Qinhuangdao** (东北大学秦皇岛分校). I received my Ph.D. from Beihang University (北京航空航天大学) in January 2026, supervised by [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授) and [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授), and my B.Eng. in Computer Science and Technology from Northeastern University.
 
 My research focuses on **graph data mining** and **computational biology**, including:
 

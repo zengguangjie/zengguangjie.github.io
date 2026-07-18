@@ -11,13 +11,9 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Software Engineering, Beihang University (北京航空航天大学), 2021.09–2026.01
+* Ph.D. in Software Engineering, Beihang University (北京航空航天大学), 2021.09–2026.01, supervised by [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授) and [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授)
 * M.Eng. in Computer Technology, Beihang University, 2019.09–2021.08 (integrated master–Ph.D. track)
 * B.Eng. in Computer Science and Technology, Northeastern University (东北大学), 2015.09–2019.06
-
-Supervisors
-======
-* [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授) and [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授), Beihang University (北京航空航天大学)
 
 Appointments
 ======
