@@ -15,10 +15,9 @@ Education
 * M.Eng. in Computer Technology, Beihang University, 2019.09–2021.08 (integrated master–Ph.D. track)
 * B.Eng. in Computer Science and Technology, Northeastern University (东北大学), 2015.09–2019.06
 
-Advisors
+Supervisors
 ======
-* Advisor (导师): [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授), Beihang University (北京航空航天大学)
-* Co-advisor (小导师 / 合作导师): [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授), Beihang University (北京航空航天大学)
+* [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授) and [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授), Beihang University (北京航空航天大学)
 
 Appointments
 ======
