@@ -22,7 +22,6 @@ Supervisors
 Appointments
 ======
 * Lecturer, Department of Computer Engineering, School of Computer and Communication Engineering (计算机与通信工程学院), Northeastern University at Qinhuangdao (东北大学秦皇岛分校), 2026–
-* Algorithm Intern, Baidu / BioMap (百图生科), 2025.10–2026.01
 
 Research Interests
 ======
