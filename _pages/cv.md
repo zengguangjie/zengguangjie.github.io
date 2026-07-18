@@ -15,6 +15,11 @@ Education
 * M.Eng. in Computer Technology, Beihang University, 2019.09–2021.08 (integrated master–Ph.D. track)
 * B.Eng. in Computer Science and Technology, Northeastern University (东北大学), 2015.09–2019.06
 
+Advisors
+======
+* Advisor (导师): [Prof. Angsheng Li](https://scse.buaa.edu.cn/info/1078/5403.htm) (李昂生教授), Beihang University (北京航空航天大学)
+* Co-advisor (小导师 / 合作导师): [Prof. Hao Peng](https://penghao-bdsc.github.io/) (彭浩教授), Beihang University (北京航空航天大学)
+
 Appointments
 ======
 * Lecturer, Department of Computer Engineering, School of Computer and Communication Engineering (计算机与通信工程学院), Northeastern University at Qinhuangdao (东北大学秦皇岛分校), 2026–
@@ -52,7 +57,6 @@ Profiles
 * [Faculty page (NEUQ)](https://jsjytx.neuq.edu.cn/info/1041/8840.htm)
 * [Google Scholar](https://scholar.google.com.hk/citations?user=s7HI3xYAAAAJ&hl=zh-CN)
 * [DBLP](https://dblp.org/pid/221/9621.html)
-* [OpenReview](https://openreview.net/profile?id=~Guangjie_Zeng1)
 * [GitHub](https://github.com/zengguangjie)
 
 Contact

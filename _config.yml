@@ -22,7 +22,7 @@ repository               : "zengguangjie/zengguangjie.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "https://avatars.githubusercontent.com/u/37269080?v=4"
+  avatar           : "profile.png"
   name             : "曾广杰 / Guangjie Zeng"
   pronouns         : # example: "she/her"
   bio              : "Lecturer · Graph data mining & computational biology"

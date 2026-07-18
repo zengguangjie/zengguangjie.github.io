@@ -1,0 +1,56 @@
+{% include base_path %}
+
+{% if post.id %}
+  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+{% else %}
+  {% assign title = post.title %}
+{% endif %}
+
+{% comment %} Authors: text before the quoted title in the citation string. {% endcomment %}
+{% assign authors = '' %}
+{% if post.citation contains '&quot;' %}
+  {% assign authors = post.citation | split: '&quot;' | first | strip %}
+{% elsif post.citation contains '"' %}
+  {% assign authors = post.citation | split: '"' | first | strip %}
+{% endif %}
+
+{% comment %} Role notes such as "(First author, CCF-A)" at the end of citation. {% endcomment %}
+{% assign pub_note = '' %}
+{% if post.citation contains '(' %}
+  {% assign note_candidate = post.citation | split: '(' | last | remove: ')' | strip %}
+  {% assign note_down = note_candidate | downcase %}
+  {% if note_down contains 'author' %}
+    {% assign pub_note = note_candidate %}
+  {% endif %}
+{% endif %}
+
+<li class="pub-item" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <span class="pub-title" itemprop="name">
+    {% if post.link %}
+      <a href="{{ post.link }}">{{ title }}</a>
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink" class="pub-permalink" title="Permalink"><i class="fa fa-link" aria-hidden="true"></i><span class="sr-only">Permalink</span></a>
+    {% else %}
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+    {% endif %}
+  </span>
+  {% if post.venue %}
+    <span class="pub-venue" itemprop="isPartOf">(<i>{{ post.venue }}</i>)</span>
+  {% endif %}
+  {% if post.paperurl or post.slidesurl or post.codeurl or post.github or post.projecturl or post.doi or post.bibtexurl %}
+    <span class="pub-links">
+      {% if post.paperurl %}<a href="{{ post.paperurl }}">PDF</a>{% endif %}
+      {% if post.slidesurl %}{% if post.paperurl %} · {% endif %}<a href="{{ post.slidesurl }}">Slides</a>{% endif %}
+      {% if post.codeurl %}{% if post.paperurl or post.slidesurl %} · {% endif %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
+      {% if post.github %}{% if post.paperurl or post.slidesurl or post.codeurl %} · {% endif %}<a href="{{ post.github }}">Code</a>{% endif %}
+      {% if post.projecturl %}{% if post.paperurl or post.slidesurl or post.codeurl or post.github %} · {% endif %}<a href="{{ post.projecturl }}">Project</a>{% endif %}
+      {% if post.doi %}{% if post.paperurl or post.slidesurl or post.codeurl or post.github or post.projecturl %} · {% endif %}<a href="{% if post.doi contains 'http' %}{{ post.doi }}{% else %}https://doi.org/{{ post.doi }}{% endif %}">DOI</a>{% endif %}
+      {% if post.bibtexurl %}{% if post.paperurl or post.slidesurl or post.codeurl or post.github or post.projecturl or post.doi %} · {% endif %}<a href="{{ post.bibtexurl }}">BibTeX</a>{% endif %}
+    </span>
+  {% endif %}
+  {% if authors != '' %}
+    <span class="pub-authors" itemprop="author">{{ authors }}</span>
+  {% endif %}
+  {% if pub_note != '' %}
+    <span class="pub-note">{{ pub_note }}</span>
+  {% endif %}
+</li>
