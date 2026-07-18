@@ -11,54 +11,52 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Software Engineering, Beihang University (北京航空航天大学), 2021.09–2026.01
+* M.Eng. in Computer Technology, Beihang University, 2019.09–2021.08 (integrated master–Ph.D. track)
+* B.Eng. in Computer Science and Technology, Northeastern University (东北大学), 2015.09–2019.06
 
-Work experience
+Appointments
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Lecturer, Department of Computer Engineering, School of Computer and Communication Engineering (计算机与通信工程学院), Northeastern University at Qinhuangdao (东北大学秦皇岛分校), 2026–
+* Algorithm Intern, Baidu / BioMap (百图生科), 2025.10–2026.01
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Research Interests
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Graph data mining (graph clustering, hypergraph learning)
+* Computational biology and three-dimensional genomics
+* Structural information theory / structural entropy
+* Medical image analysis
+
+Selected Projects
+======
+* NSFC Key Program: Structural Information and Large-scale Algorithms — Theory, Methods, and Applications (participant), 2020–2024
+* NSFC Youth Fund (Category B): Internet Public Opinion Perception and Computing Theory (participant), 2024–2026
+
+Professional Service
+======
+* Reviewer: AAAI, IJCAI, ICME, JMLC
+
+Honors
+======
+* Academic Scholarship, Beihang University, 2024
+* First-class Scholarship & Liu Dajie–Fang Wenyu Scholarship, Northeastern University, 2016
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
+
+Profiles
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
+* [Faculty page (NEUQ)](https://jsjytx.neuq.edu.cn/info/1041/8840.htm)
+* [Google Scholar](https://scholar.google.com.hk/citations?user=s7HI3xYAAAAJ&hl=zh-CN)
+* [DBLP](https://dblp.org/pid/221/9621.html)
+* [OpenReview](https://openreview.net/profile?id=~Guangjie_Zeng1)
+* [GitHub](https://github.com/zengguangjie)
+
+Contact
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* Email: [zengguangjie@neuq.edu.cn](mailto:zengguangjie@neuq.edu.cn)
+* Email: [zengguangjie@qhd.neu.edu.cn](mailto:zengguangjie@qhd.neu.edu.cn)
+* School of Computer and Communication Engineering, Northeastern University at Qinhuangdao, Qinhuangdao, China
