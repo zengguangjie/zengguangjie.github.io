@@ -32,7 +32,7 @@ Research Interests
 
 Selected Projects
 ======
-* 国自然重点项目：结构信息与大规模算法：理论、方法与应用（参与），2020–2024
+* NSFC Key Program: Structural Information and Large-scale Algorithms — Theory, Methods, and Applications (participant), 2020–2024
 
 Professional Service
 ======
